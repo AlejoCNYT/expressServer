@@ -143,10 +143,4 @@ npm-debug.log*
 - Añadir tests (Jest/Supertest).
 - Añadir CI (GitHub Actions) para lint y tests.
 
-## 📝 Licencia
-
-Este proyecto usa la licencia **ISC** (según `package.json`). Modifícala si lo necesitas.
-
----
-
-¿Quieres que lo suba como `README.md` listo para pegar en tu repo y que te deje también el `.gitignore`? Puedo generarlos con los contenidos anteriores.
+--
